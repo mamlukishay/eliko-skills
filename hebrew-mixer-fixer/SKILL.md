@@ -8,7 +8,7 @@ description: Translates accidental Hebrew keyboard input back to English by subs
 If a message contains Hebrew characters that look like accidental wrong-keyboard input, run the fix script:
 
 ```bash
-python3 /Users/mamlukishay/.cursor/skills/hebrew-mixer-fixer/fix-hebrew.py "<the message text>"
+python3 scripts/fix-hebrew.py "<the message text>"
 ```
 
 Then respond to the script's output as if it were the original message.
@@ -19,4 +19,4 @@ No preamble, no "(understood as: ...)", no explanation of what you decoded — j
 
 ## Correcting the map
 
-If the user says a character decoded wrong, update the `MAP` dict in `fix-hebrew.py` and confirm.
+If the user says a character decoded wrong, update the `MAP` dict in `scripts/fix-hebrew.py` and confirm.
