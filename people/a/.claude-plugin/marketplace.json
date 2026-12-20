@@ -1,0 +1,7 @@
+{
+  "name": "eliko-a",
+  "owner": {"name": "test"},
+  "plugins": [
+    {"name": "a-skills", "source": "./a-skills", "description": "Test plugin for person a (find-skills)"}
+  ]
+}
