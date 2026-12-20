@@ -2,6 +2,6 @@
   "name": "eliko-b",
   "owner": {"name": "test"},
   "plugins": [
-    {"name": "b-skills", "source": "./b-skills", "description": "Test plugin for person b (hebrew-mixer-fixer)"}
+    {"name": "b-skills", "source": "./people/b/b-skills", "description": "Test plugin for person b (hebrew-mixer-fixer)"}
   ]
 }
